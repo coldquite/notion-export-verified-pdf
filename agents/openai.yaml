@@ -1,0 +1,4 @@
+interface:
+  display_name: "Export Notion to Verified PDF"
+  short_description: "Assign stable IDs and verify a linked Notion PDF"
+  default_prompt: "Use $notion-export-verified-pdf to prepare this Notion page and deliver a verified PDF."
